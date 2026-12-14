@@ -3,7 +3,6 @@ title: About
 layout: single
 author_profile: true
 ---
-
 - [Contact](#contact)
 - [About Me](#about-me)
 - [Academic Experience](#academic-experience)
@@ -14,9 +13,9 @@ author_profile: true
 ## Contact
 
 **Piotr Maciąg**
-<br>
-Assistant Professor, Institute of Computer Science<br>
-Warsaw University of Technology, Warsaw, Poland<br>
+
+Assistant Professor, Institute of Computer Science
+Warsaw University of Technology, Warsaw, Poland
 Email: piotr [dot] maciag [at] pw [dot] edu [dot] pl
 
 Profiles: [Google Scholar](https://scholar.google.pl/citations?user=v--wmw0AAAAJ&hl=en) · [DBLP](https://dblp.org/pid/200/0320.html) · [LinkedIn](https://www.linkedin.com/in/piotrmaciag32/) · [GitHub](https://github.com/piotr-maciag)
@@ -40,7 +39,7 @@ I am a computer scientist working at the intersection of data mining, machine le
 
 ## Qualifications
 
-- **Ph.D. in Computer Science**, Warsaw University of Technology, 2021. Distinguished Ph.D. thesis. [Preprint](/assets/files/preprints/2021_PhD_thesis.pdf)
+- **Ph.D. in Computer Science**, Warsaw University of Technology, 2022. Distinguished Ph.D. thesis. [Preprint](/assets/files/preprints/2021_PhD_thesis.pdf)
 - **M.Sc. in Computer Science**, Rzeszow University of Technology, 2015. Graduated as an honour student.
 - **B.Sc. in Computer Science**, Rzeszow University of Technology, 2014.
 
